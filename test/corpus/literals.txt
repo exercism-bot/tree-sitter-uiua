@@ -1,0 +1,113 @@
+==================
+Numbers
+==================
+
+1 ¯2 3.5 1e9 ¯1.5e¯3 π ∞ `4
+
+---
+
+(source_file
+  (line
+    (number)
+    (number)
+    (number)
+    (number)
+    (number)
+    (number)
+    (number)
+    (number)))
+
+==================
+Strands
+==================
+
+100_400_4 "a"_"b" @a_@b
+
+---
+
+(source_file
+  (line
+    (strand
+      (number)
+      (number)
+      (number))
+    (strand
+      (string)
+      (string))
+    (strand
+      (character)
+      (character))))
+
+==================
+Characters
+==================
+
+@a @  @\n @\s @$ @# @'
+
+---
+
+(source_file
+  (line
+    (character)
+    (character)
+    (character)
+    (character)
+    (character)
+    (character)
+    (character)))
+
+==================
+Strings
+==================
+
+"Calm down, I know what I'm doing!" "a#b" "esc\"aped" $"_:_"
+
+---
+
+(source_file
+  (line
+    (string)
+    (string)
+    (string)
+    (format_string)))
+
+==================
+Multi-line strings
+==================
+
+$ first line
+$ second line
+$$ raw line
+
+---
+
+(source_file
+  (line
+    (multiline_string)))
+
+==================
+Comments
+==================
+
+# Determine whether a year is a leap year
+Leap ← ◿2/+=0◿100_400_4 # trailing
+
+---
+
+(source_file
+  (comment)
+  (binding
+    (identifier)
+    (line
+      (primitive)
+      (number)
+      (primitive)
+      (primitive)
+      (primitive)
+      (number)
+      (primitive)
+      (strand
+        (number)
+        (number)
+        (number))))
+  (comment))

@@ -1,0 +1,111 @@
+==================
+Named module
+==================
+
+┌─╴Clock
+  New     ← ◿1440+×60
+  Display ← $"_:_" ∩(⨬(∘|$"0_")=1⧻.°⋕) ⊃(⌊÷60|◿60)
+└─╴
+
+---
+
+(source_file
+  (module
+    (identifier)
+    (binding
+      (identifier)
+      (line
+        (primitive)
+        (number)
+        (primitive)
+        (primitive)
+        (number)))
+    (binding
+      (identifier)
+      (line
+        (format_string)
+        (primitive)
+        (function
+          (primitive)
+          (function
+            (primitive)
+            (format_string))
+          (primitive)
+          (number)
+          (primitive)
+          (primitive)
+          (primitive)
+          (primitive))
+        (primitive)
+        (function
+          (primitive)
+          (primitive)
+          (number)
+          (primitive)
+          (number))))))
+
+==================
+Data definition
+==================
+
+┌─╴Person
+  ~ [Name Age]
+  Initial ← ⊢
+└─╴
+~ Point {X Y}
+
+---
+
+(source_file
+  (module
+    (identifier)
+    (data_definition
+      (array
+        (identifier)
+        (identifier)))
+    (binding
+      (identifier)
+      (line
+        (primitive))))
+  (data_definition
+    (identifier)
+    (box_array
+      (identifier)
+      (identifier))))
+
+==================
+Import
+==================
+
+~ "lib.ua" ~ Foo Bar
+Lib ~ "lib.ua"
+
+---
+
+(source_file
+  (import
+    (string)
+    (identifier)
+    (identifier))
+  (import
+    (identifier)
+    (string)))
+
+==================
+Test scope
+==================
+
+---
+⍤. ≍ 1 1
+---
+
+---
+
+(source_file
+  (test_scope
+    (line
+      (primitive)
+      (primitive)
+      (primitive)
+      (number)
+      (number))))

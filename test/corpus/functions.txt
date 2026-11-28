@@ -1,0 +1,114 @@
+==================
+Multi-line switch
+==================
+
+HeyBob ← |1 ⍣(
+  "Calm down, I know what I'm doing!" ⊃AssertQuestion AssertYelled
+| "Sure." AssertQuestion
+| "Whatever."
+)
+
+---
+
+(source_file
+  (binding
+    (identifier)
+    (signature)
+    (line
+      (primitive)
+      (function
+        (string)
+        (primitive)
+        (identifier)
+        (identifier)
+        (string)
+        (identifier)
+        (string)))))
+
+==================
+Function packs
+==================
+
+Bounds ← ⊃[⊢|⊣|∘] ⊃{⇌|⧻}
+
+---
+
+(source_file
+  (binding
+    (identifier)
+    (line
+      (primitive)
+      (array
+        (primitive)
+        (primitive)
+        (primitive))
+      (primitive)
+      (box_array
+        (primitive)
+        (primitive)))))
+
+==================
+Bindings inside a function
+==================
+
+Check ← |1 (
+  Msg ← "must be positive"
+  ⍤Msg ⊸>0
+)
+
+---
+
+(source_file
+  (binding
+    (identifier)
+    (signature)
+    (line
+      (function
+        (binding
+          (identifier)
+          (line
+            (string)))
+        (primitive)
+        (identifier)
+        (primitive)
+        (primitive)
+        (number)))))
+
+==================
+Primitive words, subscripts and system functions
+==================
+
+reverse ↘₋₁ ≡⌟(◇⊡) ⊏__2 &fras "a.txt"
+
+---
+
+(source_file
+  (line
+    (primitive)
+    (primitive
+      (subscript))
+    (primitive
+      (subscript))
+    (function
+      (primitive)
+      (primitive))
+    (primitive
+      (subscript))
+    (system_function)
+    (string)))
+
+==================
+Labels and module access
+==================
+
+$Name Person~Age 3
+
+---
+
+(source_file
+  (line
+    (label)
+    (module_access
+      (identifier)
+      (identifier))
+    (number)))
